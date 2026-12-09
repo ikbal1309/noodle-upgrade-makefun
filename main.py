@@ -1,11 +1,11 @@
 from pathlib import Path
 
-# Tempering a single cold egg yolk with the instant seasoning and off-boil broth
-# uses pure emulsion technique (zero extra pans or specialty ingredients) to turn
-# watery packet soup into velvety, slow-simmered restaurant richness in seconds.
+# Boiling a single fridge-cold egg for exactly six and a half minutes delivers a
+# set white and custardy, jammy yolk that sauces the broth and turns any instant
+# noodle pack into a complete, ramen-shop bowl with zero specialty ingredients.
 ENTRY = (
-    "Whisk one cold egg yolk into the seasoning and slowly stream in off-boil broth "
-    "until it thickens into velvety gold—a twelve-hour bowl steaming under your midnight stove light."
+    "Boil one cold egg for six and a half minutes and halve it over steaming noodles "
+    "so its jammy, amber yolk spills into the broth while your rain-soaked coat drips by the door."
 )
 
 
